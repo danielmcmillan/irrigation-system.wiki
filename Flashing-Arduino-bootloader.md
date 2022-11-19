@@ -9,4 +9,4 @@ This can be done using another board already having the Arduino firmware as a pr
 1. Change Programmer to "ArduinoISP" and run Burn Bootloader
 
 Example using controller unit board to flash bootloader to a remote unit board:
-![IMG-7355](https://user-images.githubusercontent.com/22465798/202834737-05c66639-b635-406f-9b55-f0826e7db216.jpg)
+![Flashing bootloader](bootloader.jpg)
