@@ -1,15 +1,15 @@
-1. Generate BOM from Eeschema.
+1. Generate BOM from Eeschema
 
    - Choose any format (only intermediate xml file is used).
    - Xml file is written to the project folder.
 
-2. Generate Footprint Position Files from Pcbnew.
+2. Generate Footprint Position Files from Pcbnew (Fabrication Outputs -> Component Placements)
 
    - Set Output directory to "out".
    - Format: CSV, Units: Millimeters, Files: Single file for board.
    - \*-all-pos.csv file is written to the out folder.
 
-3. Generate gerber files.
+3. Generate gerber files (Fabrication Outputs -> Gerbers)
 
    - Layers: F.Cu, B.Cu, F.Paste, F.SilkS, B.SilkS, F.Mask, B.Mask, Edge.Cuts.
    - Check Use Protel filename extensions.
@@ -26,7 +26,6 @@
 
 5. Run script from https://github.com/matthewlai/JLCKicadTools.
 
-   - Install dependencies: `pip install -r requirements.txt`
    - These lines need adding to the "jlc_kicad_tools/cpl_rotations_db.csv" file:
      ```
      "^Texas_Instruments-TPS54331DR-Level_A",270
