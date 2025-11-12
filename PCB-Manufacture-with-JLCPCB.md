@@ -1,4 +1,4 @@
-> [!NOTE]
+> [!IMPORTANT]
 > The below is no longer necessary. Just install [Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit) and generate the files from the PCB editor.
 
 1. Generate BOM from Eeschema
